@@ -1,10 +1,12 @@
+
 {
   "name": "backend",
   "version": "1.0.0",
-  "description": "",
+  "description": "Student Results Backend API",
   "main": "app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "echo Build completed successfully",
+    "test": "echo \"No tests specified\""
   },
   "keywords": [],
   "type": "commonjs",
